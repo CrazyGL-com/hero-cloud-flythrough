@@ -1,7 +1,7 @@
 {
 	"name": "@crazygl/hero-cloud-flythrough",
-	"version": "0.1.0",
-	"description": "Cloud Flythrough — raymarched volumetric clouds with sun rays.",
+	"version": "0.1.1",
+	"description": "Cloud Flythrough — Raymarched volumetric clouds. The camera flies forward through layered FBM density; sunlight scatters through every step and god-rays peek through breaks. A customizable CrazyGL animated hero section — WebGL, React, drop-in.",
 	"type": "module",
 	"main": "./dist/index.js",
 	"module": "./dist/index.js",
@@ -21,7 +21,7 @@
 		"LICENSE"
 	],
 	"dependencies": {
-		"@crazygl/core": "^0.1.0"
+		"@crazygl/core": "^0.1.1"
 	},
 	"peerDependencies": {
 		"react": ">=18",
@@ -36,5 +36,29 @@
 	},
 	"publishConfig": {
 		"access": "public"
+	},
+	"keywords": [
+		"clouds",
+		"raymarching",
+		"volumetric",
+		"scattering",
+		"premium",
+		"cloud-flythrough",
+		"crazygl",
+		"hero",
+		"hero-section",
+		"webgl",
+		"react",
+		"animation",
+		"ui",
+		"landing-page",
+		"interactive",
+		"frontend",
+		"component",
+		"canvas",
+		"three"
+	],
+	"bugs": {
+		"url": "https://github.com/crazygl-com/hero-cloud-flythrough/issues"
 	}
 }
