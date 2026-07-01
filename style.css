@@ -1,0 +1,13 @@
+crazygl-hero[data-crazygl="cloud-flythrough"] {
+	crazygl-stage { position: absolute; inset: 0; z-index: 0; }
+	canvas.crazygl-cloud-flythrough-canvas {
+		display: block; position: absolute; inset: 0; width: 100%; height: 100%;
+	}
+	crazygl-content {
+		min-height: 100%;
+		display: flex; flex-direction: column; justify-content: center;
+		color: #1a2540; position: relative; z-index: 1;
+		crazygl-heading { text-shadow: 0 4px 30px rgba(255, 255, 255, 0.6); }
+		crazygl-subheading { color: rgba(40, 60, 90, 0.78); }
+	}
+}

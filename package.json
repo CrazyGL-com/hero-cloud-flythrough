@@ -1,0 +1,40 @@
+{
+	"name": "@crazygl/hero-cloud-flythrough",
+	"version": "0.1.0",
+	"description": "Cloud Flythrough — raymarched volumetric clouds with sun rays.",
+	"type": "module",
+	"main": "./dist/index.js",
+	"module": "./dist/index.js",
+	"types": "./dist/index.d.ts",
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"import": "./dist/index.js"
+		},
+		"./metadata.json": "./metadata.json",
+		"./style.css": "./style.css"
+	},
+	"files": [
+		"dist",
+		"metadata.json",
+		"style.css",
+		"LICENSE"
+	],
+	"dependencies": {
+		"@crazygl/core": "^0.1.0"
+	},
+	"peerDependencies": {
+		"react": ">=18",
+		"react-dom": ">=18"
+	},
+	"license": "Apache-2.0",
+	"author": "ybouane",
+	"homepage": "https://crazygl.com/hero/cloud-flythrough",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/crazygl-com/hero-cloud-flythrough.git"
+	},
+	"publishConfig": {
+		"access": "public"
+	}
+}

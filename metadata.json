@@ -1,0 +1,190 @@
+{
+  "name": "Cloud Flythrough",
+  "slug": "cloud-flythrough",
+  "version": 1,
+  "description": "Raymarched volumetric clouds. The camera flies forward through layered FBM density; sunlight scatters through every step and god-rays peek through breaks.",
+  "dependencies": [],
+  "authorName": "@ybouane",
+  "authorUrl": "https://x.com/ybouane",
+  "tags": [
+    "clouds",
+    "raymarching",
+    "volumetric",
+    "scattering",
+    "premium"
+  ],
+  "category": "Premium",
+  "featured": true,
+  "poster": "/images/heroes/cloud-flythrough.png",
+  "install": {
+    "package": "@crazygl/hero-cloud-flythrough"
+  },
+  "config": {
+    "managedWidth": true,
+    "innerWidth": 1100,
+    "managedHeight": true,
+    "defaultHeight": 760,
+    "styleInheritance": "none",
+    "usesCanvas": true,
+    "usesWebGL": true,
+    "pointerTracking": true,
+    "resizeTracking": true,
+    "interactive": true,
+    "supportsFontCustomization": true,
+    "interactivityModes": [
+      "pointer",
+      "none"
+    ],
+    "interactivity": "pointer"
+  },
+  "customizer": {
+    "sections": [
+      {
+        "label": "Content",
+        "fields": [
+          {
+            "id": "contentType",
+            "label": "Content Type",
+            "type": "select",
+            "default": "heading",
+            "options": [
+              {
+                "label": "Heading",
+                "value": "heading"
+              },
+              {
+                "label": "Two Columns",
+                "value": "two-columns"
+              },
+              {
+                "label": "Custom",
+                "value": "custom"
+              }
+            ]
+          },
+          {
+            "id": "heading",
+            "label": "Heading",
+            "type": "text",
+            "default": "Above the deck.",
+            "showWhen": {
+              "contentType": "heading"
+            }
+          },
+          {
+            "id": "subheading",
+            "label": "Subheading",
+            "type": "textarea",
+            "default": "Cinematic flight through soft volumetric clouds, with sunlight breaking between them.",
+            "showWhen": {
+              "contentType": "heading"
+            }
+          },
+          {
+            "id": "column1",
+            "label": "Column 1",
+            "type": "node",
+            "default": "<h2>Density raymarch</h2><p>32 steps through 3-D FBM.</p>",
+            "showWhen": {
+              "contentType": "two-columns"
+            }
+          },
+          {
+            "id": "column2",
+            "label": "Column 2",
+            "type": "node",
+            "default": "<h2>God-rays</h2><p>Light scatters through breaks toward the camera.</p>",
+            "showWhen": {
+              "contentType": "two-columns"
+            }
+          },
+          {
+            "id": "content",
+            "label": "Content",
+            "type": "node",
+            "default": "<h1>Above the deck.</h1>",
+            "showWhen": {
+              "contentType": "custom"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Sky",
+        "fields": [
+          {
+            "id": "skyTop",
+            "label": "Sky top",
+            "type": "color",
+            "default": "#3a78c8"
+          },
+          {
+            "id": "skyBottom",
+            "label": "Sky bottom",
+            "type": "color",
+            "default": "#cfe6f4"
+          },
+          {
+            "id": "cloudColor",
+            "label": "Cloud",
+            "type": "color",
+            "default": "#ffffff"
+          },
+          {
+            "id": "shadowColor",
+            "label": "Cloud shadow",
+            "type": "color",
+            "default": "#5e7798"
+          },
+          {
+            "id": "sunColor",
+            "label": "Sun",
+            "type": "color",
+            "default": "#fff5d0"
+          },
+          {
+            "id": "density",
+            "label": "Density",
+            "type": "slider",
+            "default": 1,
+            "min": 0.2,
+            "max": 2,
+            "step": 0.05
+          },
+          {
+            "id": "speed",
+            "label": "Fly speed",
+            "type": "slider",
+            "default": 0.6,
+            "min": 0,
+            "max": 2,
+            "step": 0.05
+          },
+          {
+            "id": "sunStrength",
+            "label": "Sun rays",
+            "type": "slider",
+            "default": 1,
+            "min": 0,
+            "max": 2.5,
+            "step": 0.05
+          }
+        ]
+      },
+      {
+        "label": "Typography",
+        "fields": [
+          {
+            "id": "headingFontFamily",
+            "label": "Heading Font",
+            "type": "font",
+            "default": "Inherit",
+            "showWhen": {
+              "contentType": "heading"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
